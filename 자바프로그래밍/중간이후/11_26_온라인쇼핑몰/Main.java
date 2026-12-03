@@ -33,12 +33,13 @@ public class Main {
 				int menuNum = sc.nextInt();
 				ThingsObjectQuery thingsObjectQuery = new ThingsObjectQuery();
 				if (menuNum == 1) {
-					System.out.println("1. [상품 추가]");
+					System.out.println("================[상품 추가]================");
 					thingsObjectQuery.addThingsObject(thingsObjectArray, count, sc);
-					System.out.println("4.\t" + thingsObjectArray[3].getThingName() + "\t" + thingsObjectArray[3].getThingPrice()
-							+ "원\t" + thingsObjectArray[3].getThingInventory() + "개");
+//					System.out.println("4.\t" + thingsObjectArray[3].getThingName() + "\t" + thingsObjectArray[3].getThingPrice()
+//							+ "원\t" + thingsObjectArray[3].getThingInventory() + "개");
 				} else if (menuNum == 2) {
-					System.out.println("2. [상품 수정]");
+					System.out.println("================[상품 수정]================");
+					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 3) {
 					System.out.println("3. [상품 구매]");
 				} else if (menuNum == 4) {
