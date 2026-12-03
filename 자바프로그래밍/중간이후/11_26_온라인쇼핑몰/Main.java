@@ -15,6 +15,7 @@ public class Main {
 		System.out.println("3.\t간식2\t5000원\t1200개");
 		System.out.println("[상품 추가]\t[상품 수정]\t[제품 구매]\t[프로그램 종료]");
 		
+		
 	}
 
 }
