@@ -7,6 +7,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		boolean boolEnd = true;
+		int count = 3;
 		while (boolEnd == true) {
 			
 			Scanner sc = new Scanner(System.in);
@@ -33,6 +34,9 @@ public class Main {
 				ThingsObjectQuery thingsObjectQuery = new ThingsObjectQuery();
 				if (menuNum == 1) {
 					System.out.println("1. [상품 추가]");
+					thingsObjectQuery.addThingsObject(thingsObjectArray, count, sc);
+					System.out.println("4.\t" + thingsObjectArray[3].getThingName() + "\t" + thingsObjectArray[3].getThingPrice()
+							+ "원\t" + thingsObjectArray[3].getThingInventory() + "개");
 				} else if (menuNum == 2) {
 					System.out.println("2. [상품 수정]");
 				} else if (menuNum == 3) {
