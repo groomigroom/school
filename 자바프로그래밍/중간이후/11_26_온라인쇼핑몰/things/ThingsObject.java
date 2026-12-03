@@ -36,5 +36,4 @@ public class ThingsObject {
 		this.thingInventory = thingInventory;
 	}
 	
-	
 }
