@@ -1,9 +1,9 @@
 package main.things;
 
-import java.util.Scanner;
+import java.util.*;
 
 public class ThingsObjectQuery {
-	public void addThingsObject (ThingsObject[] thingsObjectArray, int count, Scanner sc) {
+	public void addThingsObject (ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
 		System.out.println("추가할 상품명을 입력하세요");
 		String thingName = sc.next();
 		
@@ -13,12 +13,18 @@ public class ThingsObjectQuery {
 		System.out.println("상품 재고를 입력하세요");
 		int thingInventory = sc.nextInt();
 		
-		thingsObjectArray[count] =
-				new ThingsObject(thingName, thingPrice, thingInventory);
+		thingsObjectArray.add(new ThingsObject(thingName, thingPrice, thingInventory));
 		
-		count++;
+		
+
 		
 		System.out.println("상품이 추가되었습니다.");
+		
+		for (int i = 0; i < thingsObjectArray.size(); i++) {
+			System.out.println(thingsObjectArray.get(i).getThingName() + " " + 
+					thingsObjectArray.get(i).getThingPrice() + "원 " + 
+					thingsObjectArray.get(i).getThingInventory() + "개");
+		}
 
 	}
 	
