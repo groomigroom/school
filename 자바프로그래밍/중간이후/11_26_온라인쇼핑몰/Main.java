@@ -30,6 +30,7 @@ public class Main {
 			System.out.println("5. [프로그램 종료]");
 			try {
 				int menuNum = sc.nextInt();
+				ThingsObjectQuery thingsObjectQuery = new ThingsObjectQuery();
 				if (menuNum == 1) {
 					System.out.println("1. [상품 추가]");
 				} else if (menuNum == 2) {
@@ -39,8 +40,9 @@ public class Main {
 				} else if (menuNum == 4) {
 					System.out.println("4. [상품 삭제]");
 				} else if (menuNum == 5) {
-					System.out.println("5. [프로그램 종료]");
+					System.out.println("프로그램을 종료합니다. 또 이용해 주시면 감사하겠습니다.");
 					sc.close();
+					boolEnd = false;
 				}
 			} catch (ArrayIndexOutOfBoundsException e) {
 				System.out.println("1~5의 범위를 벗어난 숫자를 입력하셨습니다.1");
