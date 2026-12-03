@@ -19,8 +19,9 @@ public class Main {
 			System.out.println("2.\t간식\t4000원\t1100개");
 			System.out.println("3.\t간식2\t5000원\t1200개");
 			System.out.println();
-			ThingsObject[] thingsObjectArray = new ThingsObject[100];
-			thingsObjectArray[0] = new ThingsObject("사료", 10000, 100);
+			ArrayList<ThingsObject> thingsObjectArray = new ArrayList<ThingsObject>();
+			thingsObjectArray.add(new ThingsObject("사료", 10000, 100));
+
 			System.out.println("1.\t" + thingsObjectArray[0].getThingName() + "\t" + thingsObjectArray[0].getThingPrice()
 					+ "원\t" + thingsObjectArray[0].getThingInventory() + "개");
 			System.out.println("원하시는 메뉴를 번호로 선택해 주세요");
