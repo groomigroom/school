@@ -7,7 +7,6 @@ public class Main {
 
 	public static void main(String[] args) {
 		boolean boolEnd = true;
-		int count = 3;
 		while (boolEnd == true) {
 			
 			Scanner sc = new Scanner(System.in);
@@ -24,30 +23,25 @@ public class Main {
 			System.out.println(thingsObjectArray.get(0).getThingName() + " " + 
 			thingsObjectArray.get(0).getThingPrice() + "원 " + 
 			thingsObjectArray.get(0).getThingInventory() + "개");
-			boolEnd = false;
-			/*
-			System.out.println("1.\t" + thingsObjectArray[0].getThingName() + "\t" + thingsObjectArray[0].getThingPrice()
-					+ "원\t" + thingsObjectArray[0].getThingInventory() + "개");
 			System.out.println("원하시는 메뉴를 번호로 선택해 주세요");
 			System.out.println("1. [상품 추가]");
 			System.out.println("2. [상품 수정]");
 			System.out.println("3. [상품 구매]");
 			System.out.println("4. [상품 삭제]");
 			System.out.println("5. [프로그램 종료]");
+			
 			try {
 				int menuNum = sc.nextInt();
 				ThingsObjectQuery thingsObjectQuery = new ThingsObjectQuery();
 				if (menuNum == 1) {
 					System.out.println("================[상품 추가]================");
-					thingsObjectQuery.addThingsObject(thingsObjectArray, count, sc);
-//					System.out.println("4.\t" + thingsObjectArray[3].getThingName() + "\t" + thingsObjectArray[3].getThingPrice()
-//							+ "원\t" + thingsObjectArray[3].getThingInventory() + "개");
+					thingsObjectQuery.addThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 2) {
 					System.out.println("================[상품 수정]================");
-					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
+//					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 3) {
 					System.out.println("================[상품 구매]================");
-					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
+//					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 4) {
 					System.out.println("================[상품 삭제]================");
 				} else if (menuNum == 5) {
@@ -60,7 +54,7 @@ public class Main {
 			} catch (Exception e) {
 				System.out.println("오류가 발생했습니다.");
 			}
-			*/
+
 		}	
 
 	}
