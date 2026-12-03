@@ -1,6 +1,6 @@
 package main;
 
-import java.util.Scanner;
+import java.util.*;
 import main.things.*;
 
 public class Main {
@@ -41,10 +41,10 @@ public class Main {
 					System.out.println("================[상품 수정]================");
 					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 3) {
-					System.out.println("3. [상품 구매]");
+					System.out.println("================[상품 구매]================");
 					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 4) {
-					System.out.println("4. [상품 삭제]");
+					System.out.println("================[상품 삭제]================");
 				} else if (menuNum == 5) {
 					System.out.println("프로그램을 종료합니다. 또 이용해 주시면 감사하겠습니다.");
 					sc.close();
