@@ -11,4 +11,16 @@ public class ThingsObject {
 		this.thingPrice = thingPrice;
 		this.thingInventory = thingInventory;
 	}
+	
+	public String getThingName() {
+		return thingName;
+	}
+	
+	public int getThingPrice() {
+		return thingPrice;
+	}
+	
+	public int getThingInventory() {
+		return thingInventory;
+	}
 }
