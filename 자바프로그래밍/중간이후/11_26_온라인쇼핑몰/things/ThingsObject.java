@@ -24,6 +24,10 @@ public class ThingsObject {
 		return thingInventory;
 	}
 	
+	public void setThingName(String thingName) {
+		this.thingName = thingName;
+	}
+	
 	public void setThingPrice(int thingPrice) {
 		this.thingPrice = thingPrice;
 	}
