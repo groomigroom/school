@@ -5,14 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>t e u l</title>
     <style>
+        @font-face {
+            font-family: 'NostalgicPoliceVibe';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-6@1.0/Griun_PolSensibility-Rg.woff2') format('woff2');
+            font-weight: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'OgRenaissanceSecret';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2312-1@1.1/OG_Renaissance_Secret-Rg.woff2') format('woff2');
+            font-weight: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'HancomHunminjeongeum';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2406-1@1.0/HancomHoonminjeongeumH.woff') format('woff');
+            font-weight: normal;
+            font-display: swap;
+        }
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+
         }
     </style>
 </head>
-<body>
+<body onload="printProperties()">
+<h1>아래 내용을 싹다 분석하시오</h1>
 <h1>DOM 이란 무엇인가?</h1>
 <h1></h1>
 <div>
@@ -30,14 +53,33 @@
                                                 <div>
                                                     <div>
                                                         <div>
-                                                            <p id="myText"><span style="color: #ff0000;">이</span> <span
+                                                            <p onclick="alllerrrtt()"
+                                                               style=" font-family: 'NostalgicPoliceVibe';">클릭하세요</p>
+                                                            <p id="myText" style=" font-family: 'NostalgicPoliceVibe';">
+                                                                <span style="color: #ff0000;">이</span> <span
                                                                     style="color: #ffa600;">d</span><span
                                                                     style="color: #fff200;">i</span><span
                                                                     style="color: #00ff04;">v</span> <span
                                                                     style="color: #009dff;">태</span><span
                                                                     style="color: #1100ff;">그</span>들을 트리 구조화해서
                                                                 설명하시오</p>
-                                                            <p id="my_text_is_groomi_is_cute">김구름</p>
+                                                            <p id="my_text_is_groomi_is_cute"
+                                                               style=" font-family: 'NostalgicPoliceVibe';">
+                                                                김구름</p>
+                                                            <h3 style="font-family: 'OgRenaissanceSecret'; font-size: 55px; position: absolute; transition: all 0.6s ease 0s;"
+                                                                id="groomi_is_study2">
+                                                                <span style="color: #ff0000;">j</span>
+                                                                <span style="color: #ffa600;">a</span>
+                                                                <span style="color: #fff200;">v</span>
+                                                                <span style="color: #00ff04;">a</span>
+                                                                공부해요</h3>
+                                                            <h3 style="font-family: 'HancomHunminjeongeum'; font-size: 55px;  position: absolute; transition: all 1s linear 0s;"
+                                                                id="groomi_is_study">
+                                                                <span style="color: #ff0000;">j</span>
+                                                                <span style="color: #ffa600;">a</span>
+                                                                <span style="color: #fff200;">v</span>
+                                                                <span style="color: #00ff04;">a</span>
+                                                                공부해요</h3>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -54,13 +96,91 @@
     </div>
 </div>
 <img src="https://github.com/groomigroom/prompt/blob/main/%EA%B5%AC%EB%A6%84%EC%9D%B4_%EC%9D%B4%EB%AA%A8%ED%8B%B0%EC%BD%98/java%EA%B3%B5%EB%B6%80%ED%95%B4%EC%9A%94.png?raw=true"
-     style="width: 200px;">
+     style="width: 400px;">
+<input id="input" type="text" value="groomi is so so very cute">
+
+<h3 style=" font-family: 'NostalgicPoliceVibe';">HTML 문서 작성기 만들기 </h3>
+<hr>
+<p style=" font-family: 'NostalgicPoliceVibe';">아래에 HTML 문서를 작성하고 버튼을 클릭해 보세요.
+    새 윈도우에 HTML 문서가 출력됩니다.</p>
+<textarea id="srcText" rows="10" cols="50" style=" font-family: 'NostalgicPoliceVibe';"></textarea>
+<br>
+<br>
+<button onclick="showHTML()" style=" font-family: 'NostalgicPoliceVibe';">HTML 문서 출력하기</button>
 <script>
+    const groomi_is_study = document.getElementById("groomi_is_study")
+    const groomi_is_study2 = document.getElementById("groomi_is_study2")
+
+    let count = 0
+
+    setInterval(() => {
+        groomi_is_study.style.top = `${count}px`
+        count += 200
+        if (count >= 800) {
+            count = 0
+        }
+    }, 2000)
+
+    let count2 = 0
+
+    setInterval(() => {
+        groomi_is_study2.style.left = `${count2}px`
+        groomi_is_study2.style.bottom = `${count2 + 10}px`
+        count2 += 200
+        if (count2 >= 800) {
+            count2 = 0
+        }
+    }, 1000)
+
+
     const myText = document.querySelector("#myText")
-    myText.style.fontSize = "44px"
+    myText.style.fontSize = "88px"
     const my_text_is_groomi_is_cute = document.querySelector("#my_text_is_groomi_is_cute")
     my_text_is_groomi_is_cute.innerHTML = "grooomi is so cuuute"
 
+    function alllerrrtt() {
+        alert("공부하세요")
+        createEleeele()
+    }
+
+    function printProperties() {
+        let text = ""
+
+        document.getElementById("input").focus(); // <input> 태그에 포커스를 줌
+        text += "1. location =" + document.location + "\n";
+        text += "2. URL =" + document.URL + "\n";
+        text += "3. title =" + document.title + "\n";
+        text += "4. head의 id =" + document.head.id + "\n";
+        text += "5. body color =" + document.body.style.color + "\n";
+        text += "6. domain =" + document.domain + "\n";
+        text += "7. lastModified =" + document.lastModified + "\n";
+        text += "8. defaultView = " + document.defaultView + "\n";
+        text += "9. 문서의 로드 완료 후 readyState = " + document.readyState + "\n";
+        text += "10. referrer = " + document.referrer + "\n";
+        text += "11. activeElement = " + document.activeElement.value + "\n";
+        text += "12. documentElement의 태그 이름 = " + document.documentElement.tagName + "\n";
+        alert(text);
+    }
+
+    let win = null;
+
+    function showHTML() {
+        if (win == null || win.closed)
+            win = window.open("", "outWin", "width=300,height=200");
+        let textArea = document.getElementById("srcText");
+        win.document.open();
+        win.document.write(textArea.value);
+        win.document.close();
+    }
+
+    function createEleeele() {
+
+
+        let newDIV = document.createElement("div")
+        newDIV.innerHTML = "새로 생성한 공부내용"
+        newDIV.style.fontFamily = "NostalgicPoliceVibe"
+        groomi_is_study2.appendChild(newDIV)
+    }
 </script>
 </body>
 </html>
