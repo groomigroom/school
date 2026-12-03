@@ -38,7 +38,7 @@ public class Main {
 					thingsObjectQuery.addThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 2) {
 					System.out.println("================[상품 수정]================");
-//					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
+					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 3) {
 					System.out.println("================[상품 구매]================");
 //					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
