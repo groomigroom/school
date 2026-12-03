@@ -23,4 +23,5 @@ public class ThingsObject {
 	public int getThingInventory() {
 		return thingInventory;
 	}
+	
 }
