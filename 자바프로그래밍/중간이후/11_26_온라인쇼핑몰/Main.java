@@ -21,7 +21,11 @@ public class Main {
 			System.out.println();
 			ArrayList<ThingsObject> thingsObjectArray = new ArrayList<ThingsObject>();
 			thingsObjectArray.add(new ThingsObject("사료", 10000, 100));
-
+			System.out.println(thingsObjectArray.get(0).getThingName() + " " + 
+			thingsObjectArray.get(0).getThingPrice() + "원 " + 
+			thingsObjectArray.get(0).getThingInventory() + "개");
+			boolEnd = false;
+			/*
 			System.out.println("1.\t" + thingsObjectArray[0].getThingName() + "\t" + thingsObjectArray[0].getThingPrice()
 					+ "원\t" + thingsObjectArray[0].getThingInventory() + "개");
 			System.out.println("원하시는 메뉴를 번호로 선택해 주세요");
@@ -56,6 +60,7 @@ public class Main {
 			} catch (Exception e) {
 				System.out.println("오류가 발생했습니다.");
 			}
+			*/
 		}	
 
 	}
