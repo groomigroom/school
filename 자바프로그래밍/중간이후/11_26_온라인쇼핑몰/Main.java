@@ -42,6 +42,7 @@ public class Main {
 					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 3) {
 					System.out.println("3. [상품 구매]");
+					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 4) {
 					System.out.println("4. [상품 삭제]");
 				} else if (menuNum == 5) {
