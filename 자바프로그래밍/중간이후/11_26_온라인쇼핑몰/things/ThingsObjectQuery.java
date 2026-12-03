@@ -58,6 +58,14 @@ public class ThingsObjectQuery {
 			return;
 		}
 		
+		System.out.println("구매하실 개수를 입력하세요");
+		int buyCount = sc.nextInt();
 		
+		thingsObjectArray[arrayNum].setThingInventory(thingsObjectArray[arrayNum].getThingInventory()-buyCount);
+		
+		System.out.println(thingsObjectArray[arrayNum].getThingPrice() * buyCount + "원입니다. 입금해 주세요");
+		
+		System.out.println("1.\t" + thingsObjectArray[arrayNum].getThingName() + "\t" + thingsObjectArray[arrayNum].getThingPrice()
+				+ "원\t" + thingsObjectArray[arrayNum].getThingInventory() + "개");
 	}
 }
