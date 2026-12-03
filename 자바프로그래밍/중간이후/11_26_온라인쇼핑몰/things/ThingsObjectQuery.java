@@ -28,30 +28,33 @@ public class ThingsObjectQuery {
 
 	}
 	
-	public void modifyThingsObject (ThingsObject[] thingsObjectArray, Scanner sc) {
+	public void modifyThingsObject (ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
 		System.out.println("수정할 상품 번호를 입력하세요");
 		int arrayNum = sc.nextInt() - 1;
 		
 		//상품 번호 유효성 검사
-		if (arrayNum < 0 || arrayNum >= thingsObjectArray.length || thingsObjectArray[arrayNum] == null) {
+		if (arrayNum < 0 || arrayNum >= thingsObjectArray.size() || thingsObjectArray.get(arrayNum) == null) {
 			System.out.println("존재하지 않는 상품입니다.");
 			return;
 		}
 		
 		System.out.println("상품명의 수정값을 입력하세요");
 		String thingName = sc.next();
-		thingsObjectArray[arrayNum].setThingName(thingName);
+		thingsObjectArray.get(arrayNum).setThingName(thingName);
 		
 		System.out.println("상품 가격의 수정값을 입력하세요");
 		int thingPrice = sc.nextInt();
-		thingsObjectArray[arrayNum].setThingPrice(thingPrice);
+		thingsObjectArray.get(arrayNum).setThingPrice(thingPrice);
 		
 		System.out.println("상품 재고의 수정값을 입력하세요");
 		int thingInventory = sc.nextInt();
-		thingsObjectArray[arrayNum].setThingInventory(thingInventory);
+		thingsObjectArray.get(arrayNum).setThingInventory(thingInventory);
 		
-		System.out.println("1.\t" + thingsObjectArray[arrayNum].getThingName() + "\t" + thingsObjectArray[arrayNum].getThingPrice()
-					+ "원\t" + thingsObjectArray[arrayNum].getThingInventory() + "개");
+		for (int i = 0; i < thingsObjectArray.size(); i++) {
+			System.out.println(thingsObjectArray.get(i).getThingName() + " " + 
+					thingsObjectArray.get(i).getThingPrice() + "원 " + 
+					thingsObjectArray.get(i).getThingInventory() + "개");
+		}
 	}
 	
 	public void buyThingsObject (ThingsObject[] thingsObjectArray, Scanner sc) {
