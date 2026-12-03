@@ -13,10 +13,34 @@ public class Main {
 		System.out.println("1.\t사료\t10000원\t100개");
 		System.out.println("2.\t간식\t4000원\t1100개");
 		System.out.println("3.\t간식2\t5000원\t1200개");
+		System.out.println();
 		System.out.println("원하시는 메뉴를 번호로 선택해 주세요");
-		System.out.println("[상품 추가]\t[상품 수정]\t[제품 구매]\t[프로그램 종료]");
-		
-		
+		System.out.println("1. [상품 추가]");
+		System.out.println("2. [상품 수정]");
+		System.out.println("3. [상품 구매]");
+		System.out.println("4. [상품 삭제]");
+		System.out.println("5. [프로그램 종료]");
+		try {
+			int menuNum = sc.nextInt();
+			if (menuNum == 1) {
+				System.out.println("1. [상품 추가]");
+			} else if (menuNum == 2) {
+				System.out.println("2. [상품 수정]");
+			} else if (menuNum == 3) {
+				System.out.println("3. [상품 구매]");
+			} else if (menuNum == 4) {
+				System.out.println("4. [상품 삭제]");
+			} else if (menuNum == 5) {
+				System.out.println("5. [프로그램 종료]");
+				sc.close();
+			}
+		} catch (ArrayIndexOutOfBoundsException e) {
+			System.out.println("1~5의 범위를 벗어난 숫자를 입력하셨습니다.1");
+		} catch (Exception e) {
+			System.out.println("오류가 발생했습니다.");
+		}
+			
+
 	}
 
 }
