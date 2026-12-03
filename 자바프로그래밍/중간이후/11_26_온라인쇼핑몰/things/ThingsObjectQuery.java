@@ -47,4 +47,17 @@ public class ThingsObjectQuery {
 		System.out.println("1.\t" + thingsObjectArray[arrayNum].getThingName() + "\t" + thingsObjectArray[arrayNum].getThingPrice()
 					+ "원\t" + thingsObjectArray[arrayNum].getThingInventory() + "개");
 	}
+	
+	public void buyThingsObject (ThingsObject[] thingsObjectArray, Scanner sc) {
+		System.out.println("구매할 상품 번호를 입력하세요");
+		int arrayNum = sc.nextInt() - 1;
+		
+		//상품 번호 유효성 검사
+		if (arrayNum < 0 || arrayNum >= thingsObjectArray.length || thingsObjectArray[arrayNum] == null) {
+			System.out.println("존재하지 않는 상품입니다.");
+			return;
+		}
+		
+		
+	}
 }
