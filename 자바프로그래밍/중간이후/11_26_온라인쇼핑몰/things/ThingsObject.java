@@ -24,4 +24,9 @@ public class ThingsObject {
 		return thingInventory;
 	}
 	
+	public void setThingName(String thingName) {
+		this.thingName = thingName;
+	}
+	
+	
 }
