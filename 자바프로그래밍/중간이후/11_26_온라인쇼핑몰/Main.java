@@ -1,8 +1,11 @@
 package main;
 
+import java.util.Scanner;
+
 public class Main {
 
 	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
 		System.out.println("<구름이네 애견용품 온라인 쇼핑몰>");
 		System.out.println();
 		System.out.println("상품 목록");
