@@ -79,6 +79,13 @@ public class ThingsObjectQuery {
 	}
 
 	public void removeThingsObject (ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
-		
+		System.out.println("삭제할 상품 번호를 입력하세요");
+		int arrayNum = sc.nextInt() - 1;
+
+		//상품 번호 유효성 검사
+		if (arrayNum < 0 || arrayNum >= thingsObjectArray.size() || thingsObjectArray.get(arrayNum) == null) {
+			System.out.println("존재하지 않는 상품입니다.");
+			return;
+		}
 	}
 }
