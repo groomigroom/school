@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>t e u l</title>
+    <style>
+        @font-face {
+            font-family: 'KkuBulLim';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2') format('woff2');
+            font-weight: normal;
+            font-display: swap;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'KkuBulLim';
+        }
+    </style>
+</head>
+<body>
+<h1 id="one" style="position: absolute; top: 0px; left: 0px; transition: all 0.6s ease 0s;">
+    이벤트 리스너란?</h1>
+<button onclick="groomiError()">경고1</button>
+<button onclick="groomiError2()">경고2</button>
+<button onclick="f(event)">경고333333333333333333333333333333333333333</button>
+<a href="https://www.naver.com" target="_blank" onclick="return false">구름이네 집 보기</a>
+<form id="fooooorrrm">
+    <input type="text" placeholder="계산식 입력" id="exp" oncontextmenu="groomiError()">
+    <input type="text" placeholder="결과" id="result">
+    <button type="button" onclick="calculate()">계산하기</button>
+</form>
+<script>
+    function calculate() {
+        let exp = document.getElementById('exp')
+        let result = document.getElementById('result')
+        result.value = eval(exp.value)
+    }
+
+    function f(e) { // e는 현재 발생한 이벤트 객체
+        alert(e.type); // 이벤트 종류 출력
+        alert(e.target); // 이벤트 종류 출력
+        alert(e.clientX); // 이벤트 종류 출력
+        alert(e.clientY); // 이벤트 종류 출력
+    }
+
+
+    const groomiError = () => {
+        alert("공부하세요1")
+    }
+
+    const groomiError2 = () => {
+        setInterval(() => {
+            alert("공부하세요22")
+        }, 3000)
+    }
+
+    const h1_1 = document.querySelector("#one")
+    let h1_1_count = 0
+
+    h1_1.addEventListener("click", () => {
+        if (h1_1_count % 2 == 0) {
+            h1_1.innerHTML = "공부하세요"
+            h1_1.style.top = "200px"
+            h1_1.style.left = `${h1_1_count * 100}px`
+        } else {
+            h1_1.innerHTML = "이벤트 리스너란?"
+            h1_1.style.top = "400px"
+            h1_1.style.left = "200px"
+        }
+        h1_1_count++
+    })
+
+    h1_1.addEventListener("mouseover", () => {
+        h1_1.innerHTML = "java해요"
+    })
+
+    h1_1.addEventListener("mouseleave", () => {
+        h1_1.innerHTML = "자바 열심히 해요"
+    })
+
+
+</script>
+</body>
+</html>
