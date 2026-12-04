@@ -1,1 +1,35 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>onload로 이미지 크기 출력</title>
+    <script>
+        function changeImage() {
+            let sel = document.getElementById("sel");
+            let img = document.getElementById("myImg");
+            img.onload = function () { // 이미지 크기 출력
+                let mySpan = document.getElementById("mySpan");
+                mySpan.innerHTML = img.width + "x" + img.height;
+            }
+            let index = sel.selectedIndex; // 선택된 옵션 인덱스
+            img.src = sel.options[index].value; // <option>의 value 속성
+        }
+    </script>
+</head>
+<body onload="changeImage()">
+<h3>onload로 이미지 크기 출력</h3>
+<hr>
+<form>
+    <select id="sel" onchange="changeImage()">
+        <option value="https://github.com/groomigroom/prompt/blob/main/%EA%B5%AC%EB%A6%84%EC%9D%B4_%EC%9D%B4%EB%AA%A8%ED%8B%B0%EC%BD%98/%EC%82%B0%EB%9C%BB%ED%95%B4%EC%9A%94.png?raw=true">
+            산뜻해요
+        <option value="https://github.com/groomigroom/prompt/blob/main/%EA%B5%AC%EB%A6%84%EC%9D%B4_%EC%9D%B4%EB%AA%A8%ED%8B%B0%EC%BD%98/%EA%B3%BC%EC%A0%9C_%EB%93%9C%EB%A6%B4%EA%B2%8C%EC%9A%94.png?raw=true">
+            과제 드릴게요
+        <option value="https://github.com/groomigroom/prompt/blob/main/%EA%B5%AC%EB%A6%84%EC%9D%B4_%EC%9D%B4%EB%AA%A8%ED%8B%B0%EC%BD%98/%EA%B5%AC%EB%A6%84%EC%9D%B4%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B.jpg?raw=true">
+            ㅋㅋㅋㅋ
+    </select>
+    <span id="mySpan">이미지 크기</span>
+</form>
+<p><img id="myImg" src="media/apple.png" alt="."></p>
+</body>
+</html>
