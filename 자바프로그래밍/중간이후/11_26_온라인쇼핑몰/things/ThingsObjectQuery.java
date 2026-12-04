@@ -87,5 +87,13 @@ public class ThingsObjectQuery {
 			System.out.println("존재하지 않는 상품입니다.");
 			return;
 		}
+
+		thingsObjectArray.remove(arrayNum);
+
+		for (int i = 0; i < thingsObjectArray.size(); i++) {
+			System.out.println(thingsObjectArray.get(i).getThingName() + " " + 
+					thingsObjectArray.get(i).getThingPrice() + "원 " + 
+					thingsObjectArray.get(i).getThingInventory() + "개");
+		}
 	}
 }
