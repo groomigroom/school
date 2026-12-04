@@ -44,6 +44,7 @@ public class Main {
 					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 4) {
 					System.out.println("================[상품 삭제]================");
+					thingsObjectQuery.removeThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 5) {
 					System.out.println("프로그램을 종료합니다. 또 이용해 주시면 감사하겠습니다.");
 					sc.close();
