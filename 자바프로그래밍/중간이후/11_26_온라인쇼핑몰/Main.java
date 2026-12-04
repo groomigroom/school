@@ -40,7 +40,7 @@ public class Main {
 					System.out.println("================[상품 수정]================");
 					thingsObjectQuery.modifyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 3) {
-					System.out.println("================[장바구니 담기]================");
+					System.out.println("================[상품 구매]================");
 					thingsObjectQuery.buyThingsObject(thingsObjectArray, sc);
 				} else if (menuNum == 4) {
 					System.out.println("================[상품 삭제]================");
