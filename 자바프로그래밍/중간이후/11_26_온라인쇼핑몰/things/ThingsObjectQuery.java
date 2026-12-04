@@ -77,4 +77,8 @@ public class ThingsObjectQuery {
 		System.out.println("1.\t" + thingsObjectArray.get(arrayNum).getThingName() + "\t" + thingsObjectArray.get(arrayNum).getThingPrice()
 				+ "원\t" + thingsObjectArray.get(arrayNum).getThingInventory() + "개");
 	}
+
+	public void removeThingsObject (ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
+		
+	}
 }
