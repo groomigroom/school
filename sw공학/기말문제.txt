@@ -6,7 +6,9 @@ class Engine {
 class Car {
 	Engine carEngine = new Engine();
 }
+class Truck extends Car {
 
+}
 -----------------------
 
 순차 다이어그램과 관련한 설명으로 옳지 않은 것은?
