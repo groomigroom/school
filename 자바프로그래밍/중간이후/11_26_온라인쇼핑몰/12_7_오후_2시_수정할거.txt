@@ -1,0 +1,33 @@
+sc.nextInt()가 잘못 입력된 문자를 버퍼에서 제거하지 않고 그대로 남겨두기 때문에 무한 루프가 발생합니다.
+
+1. 원인 설명
+
+• 버퍼 잔류 현상. Scanner의 nextInt()는 정수만 읽어 들이도록 설계되어 있습니다. 사용자가 "가"나 "abc" 같은 일반 문자를 입력하면 InputMismatchException 예외를 발생시키면서, 입력받은 문자를 소비(제거)하지 않고 입력 버퍼에 그대로 둡니다.
+• 무한 반복 과정. catch (Exception e) 블록으로 넘어가 오류 메시지를 출력한 뒤 while 문의 처음으로 돌아갑니다. 이때 버퍼에 남아있던 문자를 sc.nextInt()가 다시 읽으려 시도하고, 또다시 예외가 발생하며 무한 반복에 빠지게 됩니다.
+
+2. 해결 방법
+
+예외가 발생했을 때 catch 블록 안에서 sc.nextLine()을 호출하여 버퍼에 남아있는 잘못된 입력값을 비워주면 해결됩니다.
+java
+} catch (InputMismatchException e) { // 숫자가 아닌 문자를 입력했을 때의 예외
+    System.out.println("숫자만 입력해 주세요.");
+    sc.nextLine(); // 핵심: 버퍼에 남아있는 잘못된 문자와 엔터값을 비워줌
+} catch (Exception e) {
+    System.out.println("오류가 발생했습니다.");
+    sc.nextLine(); // 안전을 위해 일반 예외에서도 버퍼 비우기
+}
+코드를 사용할 때는 주의가 필요합니다.
+
+3. 추가 팁 (1~5 외의 숫자 처리)
+
+현재 코드에서는 1~5 이외의 숫자(예: 0이나 9)를 입력해도 ArrayIndexOutOfBoundsException이 발생하지 않고 그냥 메뉴 안내만 다시 출력됩니다. if-else 문 마지막에 else를 추가해 주시면 더 명확하게 처리할 수 있습니다.
+java
+} else if (menuNum == 5) {
+    System.out.println("프로그램을 종료합니다. 또 이용해 주시면 감사하겠습니다.");
+    sc.close();
+    boolEnd = false;
+} else {
+    System.out.println("1~5 사이의 번호만 입력해 주세요.");
+}
+코드를 사용할 때는 주의가 필요합니다.
+다른 클래스(ThingsObjectQuery) 내부에서도 sc.nextInt()와 sc.nextLine()을 함께 사용하실 때 입력 씹힘 현상이 발생할 수 있는데, 해당 코드도 함께 점검해 드릴까요?
