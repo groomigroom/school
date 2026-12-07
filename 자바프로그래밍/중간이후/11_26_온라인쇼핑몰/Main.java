@@ -56,8 +56,13 @@ public class Main {
                 }
             } catch (ArrayIndexOutOfBoundsException e) {
                 System.out.println("1~5의 범위를 벗어난 숫자를 입력하셨습니다.1");
+                sc.nextLine();
+            } catch (InputMismatchException e) {
+                System.out.println("올바르지 않은 값을 입력하셨습니다.");
+                sc.nextLine();
             } catch (Exception e) {
                 System.out.println("오류가 발생했습니다.");
+                sc.nextLine();
             }
 
         }
