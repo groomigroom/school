@@ -18,12 +18,6 @@ public class ThingsObjectQuery {
 
         System.out.println("상품이 추가되었습니다.");
 
-        for (int i = 0; i < thingsObjectArray.size(); i++) {
-            System.out.println((i + 1) + ". " + thingsObjectArray.get(i).getThingName() + " " +
-                    thingsObjectArray.get(i).getThingPrice() + "원 " +
-                    thingsObjectArray.get(i).getThingInventory() + "개");
-        }
-
     }
 
     public void modifyThingsObject(ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
@@ -48,11 +42,6 @@ public class ThingsObjectQuery {
         int thingInventory = sc.nextInt();
         thingsObjectArray.get(arrayNum).setThingInventory(thingInventory);
 
-        for (int i = 0; i < thingsObjectArray.size(); i++) {
-            System.out.println(thingsObjectArray.get(i).getThingName() + " " +
-                    thingsObjectArray.get(i).getThingPrice() + "원 " +
-                    thingsObjectArray.get(i).getThingInventory() + "개");
-        }
     }
 
     public void buyThingsObject(ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
@@ -68,12 +57,15 @@ public class ThingsObjectQuery {
         System.out.println("구매하실 개수를 입력하세요");
         int buyCount = sc.nextInt();
 
-        thingsObjectArray.get(arrayNum).setThingInventory(thingsObjectArray.get(arrayNum).getThingInventory() - buyCount);
+        if (thingsObjectArray.get(arrayNum).getThingInventory() >= buyCount) {
+            thingsObjectArray.get(arrayNum).setThingInventory(thingsObjectArray.get(arrayNum).getThingInventory() - buyCount);
 
-        System.out.println(thingsObjectArray.get(arrayNum).getThingPrice() * buyCount + "원입니다. 입금해 주세요");
+            System.out.println(thingsObjectArray.get(arrayNum).getThingPrice() * buyCount + "원입니다.");
+        } else {
+            System.out.println("재고가 부족합니다. 죄송합니다.");
+        }
 
-        System.out.println("1.\t" + thingsObjectArray.get(arrayNum).getThingName() + "\t" + thingsObjectArray.get(arrayNum).getThingPrice()
-                + "원\t" + thingsObjectArray.get(arrayNum).getThingInventory() + "개");
+
     }
 
     public void removeThingsObject(ArrayList<ThingsObject> thingsObjectArray, Scanner sc) {
