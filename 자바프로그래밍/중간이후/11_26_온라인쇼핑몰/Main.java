@@ -25,10 +25,14 @@ public class Main {
             System.out.println("<구름이네 애견용품 온라인 쇼핑몰>");
             System.out.println();
             System.out.println("================[상품 목록]================");
-            for (int i = 0; i < thingsObjectArray.size(); i++) {
-                System.out.println((i + 1) + ". " + thingsObjectArray.get(i).getThingName() + " " +
-                        thingsObjectArray.get(i).getThingPrice() + "원 " +
-                        thingsObjectArray.get(i).getThingInventory() + "개");
+            if (thingsObjectArray.size() != 0) {
+                for (int i = 0; i < thingsObjectArray.size(); i++) {
+                    System.out.println((i + 1) + ". " + thingsObjectArray.get(i).getThingName() + " " +
+                            thingsObjectArray.get(i).getThingPrice() + "원 " +
+                            thingsObjectArray.get(i).getThingInventory() + "개");
+                }
+            } else {
+                System.out.println("등록된 상품이 없습니다.");
             }
             System.out.println();
             System.out.println("=============[메뉴를 선택해 주십시오.]=============");
