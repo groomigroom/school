@@ -11,9 +11,9 @@ public class Main {
 
 
         Scanner sc = new Scanner(System.in);
-        System.out.println("<구름이네 애견용품 온라인 쇼핑몰>");
-        System.out.println();
-        System.out.println("상품 목록");
+//        System.out.println("<구름이네 애견용품 온라인 쇼핑몰>");
+//        System.out.println();
+//        System.out.println("상품 목록");
 //			System.out.println("상품 번호\t상품명\t가격\t재고");
 //			System.out.println("1.\t사료\t10000원\t100개");
 //			System.out.println("2.\t간식\t4000원\t1100개");
@@ -21,13 +21,17 @@ public class Main {
 //			System.out.println();
         ArrayList<ThingsObject> thingsObjectArray = new ArrayList<ThingsObject>();
         thingsObjectArray.add(new ThingsObject("사료", 10000, 100));
-        for (int i = 0; i < thingsObjectArray.size(); i++) {
-            System.out.println((i + 1) + ". " + thingsObjectArray.get(i).getThingName() + " " +
-                    thingsObjectArray.get(i).getThingPrice() + "원 " +
-                    thingsObjectArray.get(i).getThingInventory() + "개");
-        }
         while (boolEnd == true) {
-            System.out.println("원하시는 메뉴를 번호로 선택해 주세요");
+            System.out.println("<구름이네 애견용품 온라인 쇼핑몰>");
+            System.out.println();
+            System.out.println("================[상품 목록]================");
+            for (int i = 0; i < thingsObjectArray.size(); i++) {
+                System.out.println((i + 1) + ". " + thingsObjectArray.get(i).getThingName() + " " +
+                        thingsObjectArray.get(i).getThingPrice() + "원 " +
+                        thingsObjectArray.get(i).getThingInventory() + "개");
+            }
+            System.out.println();
+            System.out.println("=============[메뉴를 선택해 주십시오.]=============");
             System.out.println("1. [상품 추가]");
             System.out.println("2. [상품 수정]");
             System.out.println("3. [상품 구매]");
